@@ -1,9 +1,9 @@
-## # Casos de Testes Referente ao novo desenvolvimento da feature do cupom de desconto.
-
+1. Casos de Testes Referente ao novo desenvolvimento da feature do cupom de desconto.
+   Fiz os casos todos em BDD.
 
 • Validar aplicar cupom de desconto válido
 
-    Dado estou no modal de carrinho de compras<br>
+    Dado estou no modal de carrinho de compras
     Quando eu aplico o cupom “FRETEGRATIS”
     E clico no botão “Usar Cupom”
     Então o cliente e direcionado para a página do carrinho
