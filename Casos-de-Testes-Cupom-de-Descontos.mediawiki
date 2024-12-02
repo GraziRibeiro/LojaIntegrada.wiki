@@ -1,0 +1,76 @@
+## # Casos de Testes Referente ao novo desenvolvimento da feature do cupom de desconto.
+
+
+• Validar aplicar cupom de desconto válido
+
+    Dado estou no modal de carrinho de compras<br>
+    Quando eu aplico o cupom “FRETEGRATIS”
+    E clico no botão “Usar Cupom”
+    Então o cliente e direcionado para a página do carrinho
+    E o cupom de desconto estará aplicado com sucesso.
+
+
+• Validar aplicar cupom 10OFF válido
+
+    Dado estou no modal de carrinho de compras
+    Quando eu aplico o cupom “10OFF”
+    E clico no botão “Usar Cupom”
+    E o cliente e direcionado para o Carrinho de compras
+    Então verifico que o cupom de desconto de 10OFF foi aplicado
+    E valido se está aparecendo o valor de desconto
+    E valido o Total se foi aplicado o desconto
+
+• Validar ao aplicar um cupom específico
+
+    Dado que estou no modal do carrinho
+    E adicionei um produto de R$ 270,00 Reais
+    Quando eu aplico o cupom “30OFF”
+    E clico no botão “Usar Cupom”
+    Então devo validar se foi dado o desconto de 30 reais no valor total
+    E validar se está aparecendo o valor do desconto.
+
+• Validar cupom com limite de uso
+
+    Dado que o cupom “20LIMITADO” com limite de uso
+    E estou no modal do carrinho de compras
+    Quando aplico o cupom “20LIMITADO” e já foi usado todo o limite 
+    E clico no botão “Usar Cupom”
+    Então deverá aparecer a mensagem “cupom não encontrado”
+
+• Validar ao aplicar cupom vencido
+
+    Dado que estou no modal do carrinho de compras
+    Quando aplico o cupom “CUPOMVENCIDO”
+    E clico no botão “Usar Cupom”
+    Então deve aparecer uma mensagem indicando que o cupom está vencido 
+    E o valor total deve continuar o mesmo
+
+• Validar se é possível incluir mais de um cupom
+
+    Dado que estou no modal do carrinho de compras
+    Quando aplico o cupom “FRETEGRATIS”
+    E clico no botão “Usar Cupom”
+    E o sistema abre a tela do carrinho
+    Então verifico que não pode ser incluído mais de um cupom
+    E abaixo do cupom deverá apresentar a mensagem “Alguns cupons não são cumulativos com promoções”
+
+• Validar se ao remover um cupom aplicado o valor volta ao total do produto
+
+    Dado que apliquei um cupom
+    E vejo o valor total atualizado com o desconto
+    Quando eu removo o cupom
+    Então o valor total dever ser atualizado ao valor original sem desconto
+
+
+• Validar quando já tem um cupom no carrinho
+
+    Dado já tenho um cupom no incluído no carrinho
+    E escolho um novo produto
+    Quando visualizo o modal do carrinho
+    Então o cupom de desconto está sendo informado com o valor do desconto.
+
+• Validar com um cupom fake
+
+    Dado que estou no modal de carrinho de compras
+    Quando incluir um cupom FAKE
+    Então o cliente e direcionado para o carrinho com a mensagem “Cupom não encontrado”
